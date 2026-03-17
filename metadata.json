@@ -1,0 +1,5 @@
+{
+  "name": "MacroMetric",
+  "description": "Simple logs. Serious stats. A mobile-first meal tracking application that calculates BMI, nutritional goals, and tracks daily intake with AI-powered meal analysis.",
+  "requestFramePermissions": []
+}

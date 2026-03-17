@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Google Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-google-blue: #4285F4;
+  --color-google-red: #EA4335;
+  --color-google-yellow: #FBBC05;
+  --color-google-green: #34A853;
+}
+
+@layer base {
+  body {
+    @apply bg-[#121212] text-[#E8EAED] font-sans antialiased;
+  }
+}
+
+.google-card {
+  @apply bg-[#1E1E1E] border border-[#3C4043] shadow-none rounded-lg p-6 transition-all hover:shadow-md;
+}
+
+.google-button-primary {
+  @apply bg-google-blue text-white rounded-md px-6 py-2 font-medium transition-all hover:bg-[#8AB4F8] hover:text-[#202124] active:bg-[#AECBFA] shadow-sm;
+}
+
+.google-input {
+  @apply w-full px-4 py-2 bg-[#202124] border border-[#3C4043] rounded-md focus:outline-none focus:ring-1 focus:ring-google-blue focus:border-google-blue transition-all text-sm text-[#E8EAED];
+}
+
